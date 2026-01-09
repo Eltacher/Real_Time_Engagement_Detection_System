@@ -1,0 +1,47 @@
+============================================================
+ENGAGEMENT MODEL TRAINING REPORT
+============================================================
+
+Model Type: RANDOMFOREST
+CV Strategy: video
+CV Folds: 5
+Feature Engineering: False
+
+Dataset:
+  Total samples: 2892
+  Features: 9
+  Class 0 (class_0): 963 (33.3%)
+  Class 1 (class_1): 1929 (66.7%)
+
+Cross-Validation Results (5-fold video):
+
+  ACCURACY:
+    Test:  0.7055 ± 0.0331
+    Train: 0.8778 ± 0.0056
+  PRECISION:
+    Test:  0.6611 ± 0.0619
+    Train: 0.8821 ± 0.0053
+  RECALL:
+    Test:  0.6514 ± 0.0666
+    Train: 0.8384 ± 0.0120
+  F1:
+    Test:  0.6495 ± 0.0644
+    Train: 0.8546 ± 0.0094
+
+Feature Importance (top 15):
+   1. avg_ear                       : 0.2182
+   2. gaze_deviation                : 0.1749
+   3. right_ear                     : 0.1721
+   4. left_ear                      : 0.1376
+   5. mar                           : 0.0875
+   6. head_yaw                      : 0.0859
+   7. head_roll                     : 0.0597
+   8. head_pitch                    : 0.0443
+   9. face_detected                 : 0.0199
+
+Interpretation:
+  Test accuracy: 0.706
+  Random baseline: 0.500
+  Improvement: 0.206 (41.1%)
+
+============================================================
